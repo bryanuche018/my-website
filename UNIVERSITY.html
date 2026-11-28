@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University College Ikeja</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #071f55;
+        }
+
+        /* TOP BAR */
+        .topbar {
+            background: #06265f;
+            color: white;
+            padding: 12px 4%;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        /* HEADER */
+        header {
+            background: white;
+            padding: 15px 4%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            font-size: 55px;
+        }
+
+        .logo h1 {
+            font-size: 25px;
+            color: #06265f;
+        }
+
+        .logo p {
+            font-style: italic;
+            margin-top: 5px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #071f55;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e8a900;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            min-height: 450px;
+            background:
+                linear-gradient(90deg,
+                rgba(0, 35, 110, 0.95),
+                rgba(0, 35, 110, 0.2)),
+                url("https://images.unsplash.com/photo-1562774053-701939374585")
+                center/cover no-repeat;
+
+            display: flex;
+            align-items: center;
+            padding: 50px 4%;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero h2 {
+            font-size: 52px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 22px;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+
+        .hero button {
+            background: #ffbf00;
+            border: none;
+            padding: 16px 35px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+        /* FEATURES */
+        .features {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px 4%;
+            background: #f2f5fc;
+        }
+
+        .feature {
+            font-size: 19px;
+            font-weight: bold;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            padding: 40px 4%;
+            flex-wrap: wrap;
+        }
+
+        .about img {
+            width: 40%;
+            min-width: 280px;
+            border-radius: 10px;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .about-text h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .about-text p {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .about-text button {
+            background: #06265f;
+            color: white;
+            padding: 14px 25px;
+            border: none;
+            margin-top: 20px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        /* QUICK LINKS */
+        .quick-links {
+            background: #06265f;
+            color: white;
+            padding: 25px;
+            margin: 20px 4%;
+            border-radius: 10px;
+        }
+
+        .quick-links h2 {
+            margin-bottom: 15px;
+        }
+
+        .quick-links a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            margin: 14px 0;
+        }
+
+        .quick-links a:hover {
+            color: #ffbf00;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #03183d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* MOBILE PHONE */
+        @media (max-width: 768px) {
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .hero h2 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .about img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+        <span>✉ info@uci.edu.ng</span>
+        <span>☎ +234 802 123 4567</span>
+        <span>📍 Ikeja, Lagos, Nigeria</span>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <div class="logo-icon">🎓</div>
+            <div>
+                <h1>UNIVERSITY COLLEGE IKEJA</h1>
+                <p>Knowledge for a Better Future</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#academics">Academics</a>
+            <a href="#admissions">Admissions</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to University College Ikeja</h2>
+
+            <p>
+                A centre of academic excellence,
+                innovation and character development.
+            </p>
+
+            <button>
+                <a href="C:\Users\user\Desktop\NAVBAR PROJECT\KTML.HTML">LEARN MORE</a>
+
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+        <div class="feature">🎓 Quality Education</div>
+        <div class="feature">💡 Innovation & Research</div>
+        <div class="feature">👨‍🎓 Supportive Community</div>
+        <div class="feature">🏆 Excellence Always</div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <img
+        src="C:\Users\user\Pictures\Camera Roll\8aee6f89-2979-44b9-8b7a-c2847fc19970.png"
+        alt="University students studying together">
+
+        <div class="about-text">
+            <h2>About Us</h2>
+
+            <p>
+                University College Ikeja (UCI) is committed
+                to providing high-quality education,
+                fostering innovation and building a
+                brighter future for our students and society.
+            </p>
+
+            <button><a href="C:\Users\user\Desktop\NAVBAR PROJECT\Register.html"> About our University</a></button>
+        </div>
+
+    </section>
+
+    <!-- QUICK LINKS -->
+    <section class="quick-links" id="admissions">
+        <h2>Quick Links</h2>
+
+        <a href="C:\Users\user\Desktop\NAVBAR PROJECT\SCHOOL FORM.HTML">Apply for Admission →</a>
+        <a href="C:\Users\user\Desktop\NAVBAR PROJECT\over.htC:\Users\user\Desktop\NAVBAR PROJECT\over.html">Check Admission Status →</a>
+        <a href="">Academic Calendar →</a>
+        <a href="">Pay School Fees →</a>
+        <a href="#contact">Contact Us →</a>
+    </section>
+
+    <!-- ACADEMICS -->
+    <section id="academics" style="padding: 40px; text-align: center;">
+        <h2>Our Academics</h2>
+        <p>Discover learning opportunities at University College Ikeja.</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <h3>UNIVERSITY COLLEGE IKEJA</h3>
+        <p>Knowledge for a Better Future</p>
+        <p>© 2026 University College Ikeja. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
